@@ -56,6 +56,10 @@ payload:
   # 略略略Emby
   - DOMAIN-SUFFIX,5671234.xyz
   - DOMAIN-SUFFIX,cloudflarestorage.com
+
+  # mygoemby
+  - DOMAIN,mygo.agagag.eu.org
+  - DOMAIN,mygo2.agagag.eu.org
    
   # cloudflare验证相关
   - DOMAIN,ax.cloudflare.dev
