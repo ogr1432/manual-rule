@@ -29,6 +29,11 @@ payload:
   - DOMAIN,api.hills.im
 
   # emby公益服
+  # ETFLIX 
+  - DOMAIN,goemby.entertang.work
+  - DOMAIN,goemby.etflix.lol
+  - DOMAIN,embygogo.entertang.work
+  
   #予初
   - DOMAIN,13.yusen.cyou
   - DOMAIN,aaa.yusen6.ccwu.cc
