@@ -30,9 +30,9 @@ payload:
 
   # emby公益服
   # ETFLIX 
-  - DOMAIN,goemby.entertang.work
-  - DOMAIN,goemby.etflix.lol
-  - DOMAIN,embygogo.entertang.work
+  #- DOMAIN,goemby.entertang.work
+  #- DOMAIN,goemby.etflix.lol
+  #- DOMAIN,embygogo.entertang.work
   
   #予初
   - DOMAIN,13.yusen.cyou
