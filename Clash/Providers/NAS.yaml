@@ -40,6 +40,9 @@ payload:
   - DOMAIN,emby.yusen.us.ci
   - DOMAIN,embya.yusen.cyou
   - DOMAIN,emby.yusen.cc.cd
+
+  #Paul
+  - DOMAIN,cf.imetyou.top
   
   # 非越媒体库（服务器地址）
   # - DOMAIN-SUFFIX,sfcj.org
