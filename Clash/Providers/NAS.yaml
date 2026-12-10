@@ -43,6 +43,7 @@ payload:
 
   #Paul
   - DOMAIN-SUFFIX,imetyou.top
+  - DOMAIN,alisttest.imetyou.top
   
   # 非越媒体库（服务器地址）
   # - DOMAIN-SUFFIX,sfcj.org
