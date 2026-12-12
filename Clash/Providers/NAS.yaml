@@ -44,6 +44,9 @@ payload:
   #Paul
   - DOMAIN-SUFFIX,imetyou.top
   - DOMAIN,alisttest.imetyou.top
+
+  #随时跑路
+  - DOMAIN,emby.kingemby.com
   
   # 非越媒体库（服务器地址）
   # - DOMAIN-SUFFIX,sfcj.org
