@@ -70,6 +70,9 @@ payload:
   - DOMAIN-SUFFIX,5671234.xyz
   - DOMAIN-SUFFIX,cloudflarestorage.com
 
+  # NON Emby
+  - DOMAIN-SUFFIX,nonx.eu.cc
+
   # mygoemby
   - DOMAIN,mygo.agagag.eu.org
   - DOMAIN,mygo2.agagag.eu.org
