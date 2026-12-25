@@ -76,6 +76,9 @@ payload:
   # mygoemby
   - DOMAIN,mygo.agagag.eu.org
   - DOMAIN,mygo2.agagag.eu.org
+
+  # CC Emby
+  - DOMAIN,ccemby.eu.org
    
   # cloudflare验证相关
   - DOMAIN,ax.cloudflare.dev
