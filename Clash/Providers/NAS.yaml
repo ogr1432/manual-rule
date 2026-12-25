@@ -79,7 +79,7 @@ payload:
 
   # CC Emby
   - DOMAIN,ccemby.eu.org
-   
+  - DOMAIN-SUFFIX,ccisp.eu.org   
   # cloudflare验证相关
   - DOMAIN,ax.cloudflare.dev
   - DOMAIN,stun.cloudflare.com
