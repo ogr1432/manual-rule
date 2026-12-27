@@ -50,10 +50,10 @@ payload:
   - DOMAIN,emby.kingemby.com
   
   # 非越媒体库（服务器地址）
-  # - DOMAIN-SUFFIX,sfcj.org
+   - DOMAIN-SUFFIX,sfcj.org
   
   # 非越媒体库(推流服务器地址，公益服要求加入代理列表)
-  - DOMAIN,media.emby.pro
+  # - DOMAIN,media.emby.pro
   
   # nyamdia 加入直连可能播不起
   - DOMAIN-SUFFIX,bangumi.ca
